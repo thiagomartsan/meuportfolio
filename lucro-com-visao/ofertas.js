@@ -1,0 +1,6 @@
+// Preencher somente após aprovação editorial e criação da oferta real na Kiwify.
+window.LCV_OFERTAS = {
+  premium: { title: 'LCV Premium', description: 'Biblioteca de inteligência empresarial aplicada. Assinatura mensal planejada, com acesso aos estudos e instrumentos liberados.', items: ['Estudos empresariais premium', 'Instrumentos editáveis vinculados às edições disponíveis', 'Exemplos calculados e roteiros de aplicação'], price: 'R$ 19,90/mês (proposta de lançamento)', checkout: '', ready: false, recurring: true },
+  ironberg: { title: 'O valor que já está dentro do negócio', description: 'Estudo independente da Ironberg — estratégias para avaliar novas receitas e uso da capacidade existente.', items: ['Artigo premium em PDF', 'Planilha editável com quatro instrumentos', 'Exemplos didáticos e plano de ação de 30 dias'], price: '', checkout: '', ready: false },
+  engenharia: { title: 'Crescer exige capital. Honrar exige caixa.', description: 'Estudo independente da Engenharia do Corpo — arquitetura financeira e compromissos de expansão.', items: ['Artigo premium em PDF', 'Mapa de Compromissos e Liquidez por Entidade (previsto)', 'Cenários didáticos e plano de análise de 15 dias úteis'], price: '', checkout: '', ready: false }
+};
