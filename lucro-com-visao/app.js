@@ -35,4 +35,3 @@ let scheduled=false;function onScroll(){scheduled=false;const max=Math.max(1,doc
 function scheduleScroll(){if(!scheduled){scheduled=true;requestAnimationFrame(onScroll)}}
 window.addEventListener('scroll',scheduleScroll,{passive:true});window.addEventListener('resize',scheduleScroll,{passive:true});onScroll();
 
-const form=document.querySelector('#lead');form.addEventListener('submit',e=>e.preventDefault());
