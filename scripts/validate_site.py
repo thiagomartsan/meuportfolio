@@ -76,7 +76,7 @@ try:
         if not canonical or canonical.get('href') != url:
             errors.append(f'sitemap: canonical divergente {url}')
         for tag in soup.find_all('meta'):
-            if tag.get('name', '').lower() in ('robots', 'googlebot') and re.search(r'\\b(?:noindex|none)\\b', tag.get('content', ''), re.I):
+            if tag.get('name', '').lower() in ('robots', 'googlebot') and re.search(r'\b(?:noindex|none)\b', tag.get('content', ''), re.I):
                 errors.append(f'sitemap: indexacao bloqueada {url}')
     for url in sorted(required_public - seen):
         errors.append(f'sitemap: pagina publica obrigatoria ausente {url}')
@@ -89,7 +89,7 @@ for rel in sorted(intentional_noindex):
         errors.append(f'{rel}: pagina auxiliar ausente')
         continue
     soup = BeautifulSoup(p.read_text(encoding='utf-8'), 'html.parser')
-    if not any(re.search(r'\\b(?:noindex|none)\\b', tag.get('content', ''), re.I) for tag in soup.find_all('meta', attrs={'name': 'robots'})):
+    if not any(re.search(r'\b(?:noindex|none)\b', tag.get('content', ''), re.I) for tag in soup.find_all('meta', attrs={'name': 'robots'})):
         errors.append(f'{rel}: noindex intencional ausente')
 
 if errors:
